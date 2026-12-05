@@ -1,0 +1,31 @@
+
+{
+  "id": "/",
+  "name": "VAEON",
+  "short_name": "VAEON",
+  "description": "VAEON - Intelligent Digital Platform",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "display_override": [
+    "standalone",
+    "fullscreen"
+  ],
+  "orientation": "portrait",
+  "background_color": "#07111F",
+  "theme_color": "#0066FF",
+  "icons": [
+    {
+      "src": "/logo.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/logo.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ]
+}
