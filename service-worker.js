@@ -1,7 +1,6 @@
+const CACHE_NAME = "vaeon-cache-v4";
 
-const CACHE_NAME = "vaeon-cache-v3";
-
-const FILES_TO_CACHE = ["/", "/index.html", "/manifest.json", "/logo.png"];
+const FILES_TO_CACHE = ["/", "/index.html", "/manifest.json", "/logo.png", "/icon-192.png", "/icon-512.png"];
 
 self.addEventListener("install", (event) => {
   event.waitUntil(
