@@ -40,5 +40,10 @@
     }
   ],
   "prefer_related_applications": false,
-  "lang": "en"
+  "lang": "en",
+  "description": "Vaeon is a smart AI assistant app: chat, create images, build websites, learn and write in English, Hindi and Hinglish.",
+  "categories": [
+    "productivity",
+    "utilities"
+  ]
 }
