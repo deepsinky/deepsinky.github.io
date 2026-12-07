@@ -7,9 +7,10 @@
   "display": "fullscreen",
   "display_override": [
     "fullscreen",
-    "standalone"
+    "standalone",
+    "minimal-ui"
   ],
-  "orientation": "portrait",
+  "orientation": "any",
   "background_color": "#000622",
   "theme_color": "#0a0d14",
   "icons": [
@@ -37,5 +38,7 @@
       "type": "image/png",
       "purpose": "maskable"
     }
-  ]
+  ],
+  "prefer_related_applications": false,
+  "lang": "en"
 }
